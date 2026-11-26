@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Renda com IA](guia/assets/banner-en.jpg)](https://inematds.github.io/renda-com-ia/guia/en/)
+[![Renda com IA](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 ## What It Is
 
@@ -12,7 +12,7 @@ You already know problems, customers, and decisions that a tool alone cannot und
 
 Your experience can guide an AI team in organizing requests, preparing drafts, and tracking a delivery. You direct and review. The kit helps you move from that vision to a map and an offer; it does not install or run agents.
 
-[Complete guide](https://inematds.github.io/renda-com-ia/guia/en/) · [Videos](https://inematds.github.io/renda-com-ia/videos/)
+[Complete guide](https://linnoff88-dev.github.io/arckhe-/guia/en/) · [Videos](https://linnoff88-dev.github.io/arckhe-/videos/)
 
 ## Start with Your Vision
 
@@ -41,4 +41,4 @@ python3 scripts/testar.py
 
 The first video is preserved: https://www.youtube.com/watch?v=aQoAdOuU_K4 . The second is in production with the vision of possibility and building. [Comparison plan](comparacao/PLANO.md) and [frozen guide A](comparacao/a/guia/). This is an editorial comparison, with different dates and exposure.
 
-[New video: your experience can lead an AI team](https://www.youtube.com/watch?v=zOCYbP3yoR8) · [Player](https://inematds.github.io/renda-com-ia/videos/possibilidades/)
+[New video: your experience can lead an AI team](https://www.youtube.com/watch?v=zOCYbP3yoR8) · [Player](https://linnoff88-dev.github.io/arckhe-/videos/possibilidades/)

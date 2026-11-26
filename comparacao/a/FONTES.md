@@ -13,5 +13,5 @@ https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-elec
 Anthropic, Claude Frontier Academy: compromisso anunciado deUS$100milhões e meta de formar10mil Frontier Deployed Engineers até fim2027 com parceiros. Meta nêo comprova execuçêo, acesso aberto ou contrataçêo garantida.
 https://www.anthropic.com/news/claude-frontier-academy
 
-## O que é análise do INEMA
+## O que é análise do ARCKHÉ
 Os seis caminhos sêo hipóteses de investigaçêo. O exemplo da empresa de manutençêo e os preenchimentos do kit sêo fictícios. Plano30dias é agenda de investigaçêo, nêo promessa de qualificaçêo. O conferidor só conta campos preenchidos: nêo atesta evidências nem prevê renda.

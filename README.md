@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Renda com IA](guia/assets/banner.jpg)](https://inematds.github.io/renda-com-ia/guia/)
+[![Renda com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## O que êÂ©
 
@@ -18,7 +18,7 @@ VocêÂª jêÂ¡ conhece problemas, clientes e decisêÂµes que uma ferr
 
 Sua experiêÂªncia pode orientar uma equipe de IA para organizar pedidos, preparar rascunhos e acompanhar uma entrega. VocêÂª dirige e revisa. O kit ajuda a passar dessa visêÂ£o a um mapa e a uma oferta; nêÂ£o instala nem executa agentes.
 
-[Guia completo](https://inematds.github.io/renda-com-ia/guia/) êÂ· [VêÂ­deos](https://inematds.github.io/renda-com-ia/videos/)
+[Guia completo](https://linnoff88-dev.github.io/arckhe-/guia/) êÂ· [VêÂ­deos](https://linnoff88-dev.github.io/arckhe-/videos/)
 
 ## Comece pela sua visêÂ£o
 
@@ -47,7 +47,7 @@ python3 scripts/testar.py
 
 O primeiro vêÂ­deo estêÂ¡ preservado: https://www.youtube.com/watch?v=aQoAdOuU_K4 . O segundo estêÂ¡ em produêÂ§êÂ£o com a visêÂ£o de possibilidade e construêÂ§êÂ£o. [Plano de comparaêÂ§êÂ£o](comparacao/PLANO.md) e [guia A congelado](comparacao/a/guia/). êâ° comparaêÂ§êÂ£o editorial, com datas e exposiêÂ§êÂ£o diferentes.
 
-[Novo vêÂ­deo: sua experiêÂªncia pode dirigir uma equipe de IA](https://www.youtube.com/watch?v=zOCYbP3yoR8) êÂ· [Player](https://inematds.github.io/renda-com-ia/videos/possibilidades/)
+[Novo vêÂ­deo: sua experiêÂªncia pode dirigir uma equipe de IA](https://www.youtube.com/watch?v=zOCYbP3yoR8) êÂ· [Player](https://linnoff88-dev.github.io/arckhe-/videos/possibilidades/)
 
 ---
 

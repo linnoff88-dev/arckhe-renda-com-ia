@@ -11,6 +11,6 @@ Comparar seis caminhos, escolher dois e executar um plano de investigaçêo de30
 ## Capabilities and Constraints
 Fichas Markdown e CSV, guia PT EN ES, conferidor local. Nêo faz recomendações de investimento, previsêo de salários, contrataçêo, automaçêo ou formaçêo elétrica.
 ## Brand Commitments
-Template INEMA dark âmbar obrigatório por instruçêo global; links INEMA.CLUB/PRO, temas claro/escuro.
+Template ARCKHÉ dark âmbar obrigatório por instruçêo global; links ARCKHÉ AI/PRO, temas claro/escuro.
 ## Evidence on Hand
 Fontes METR, DOE/LBNL e Anthropic em FONTES.md. Exemplo fictício explicitamente marcado. Nenhum ganho real medido.

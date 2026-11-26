@@ -2,10 +2,10 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Renda com IA](guia/assets/banner.jpg)](https://inematds.github.io/renda-com-ia/guia/)
+[![Renda com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 
-🎬 [Vídeo em português.](https://inematds.github.io/renda-com-ia/videos/)
+🎬 [Vídeo em português.](https://linnoff88-dev.github.io/arckhe-/videos/)
 
 ## O que é
 
@@ -13,7 +13,7 @@ Você quer continuar útil no trabalho enquanto a inteligência artificial assum
 
 ## Guia de uso
 
-https://inematds.github.io/renda-com-ia/guia/
+https://linnoff88-dev.github.io/arckhe-/guia/
 
 ## Primeiro uso
 
