@@ -1,4 +1,4 @@
-"""Regressão dos contratos do CSV: exemplo, vazio, incompleto e malformado."""
+"""Regressêo dos contratos do CSV: exemplo, vazio, incompleto e malformado."""
 import tempfile,unittest
 from pathlib import Path
 from conferir import conferir,FIELDS

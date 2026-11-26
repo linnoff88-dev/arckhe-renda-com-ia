@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Organiza seu mapa em uma página Markdown. Não instala nem executa agentes."""
+"""Organiza seu mapa em uma página Markdown. Nêo instala nem executa agentes."""
 import argparse,json,sys
 from pathlib import Path
 CAMPOS=['nome','para_quem','resultado','experiencia','aprovacao_humana','demonstracao','oferta','fora_do_escopo','algo_seu','proximo_passo']
@@ -14,9 +14,9 @@ def validar(d):
  return d
 def montar(d):
  validar(d)
- linhas=['# '+d['nome'],'','Mapa de uma operação proposta. Este documento não comprova funcionamento, demanda ou renda.','','## O resultado que quero conduzir',d['resultado'],'','**Para quem:** '+d['para_quem'],'','**Experiência que orienta:** '+d['experiencia'],'','## Papéis da equipe']
+ linhas=['# '+d['nome'],'','Mapa de uma operaçêo proposta. Este documento nêo comprova funcionamento, demanda ou renda.','','## O resultado que quero conduzir',d['resultado'],'','**Para quem:** '+d['para_quem'],'','**Experiência que orienta:** '+d['experiencia'],'','## Papéis da equipe']
  for r in d['papeis']:linhas+=['','### '+r['nome'],'- Recebe: '+r['recebe'],'- Entrega: '+r['entrega'],'- Chama você quando: '+r['chama_voce']]
- for title,key in [('Aprovação humana','aprovacao_humana'),('Primeira demonstração','demonstracao'),('Rascunho de oferta','oferta'),('Fora do escopo','fora_do_escopo'),('O que quero construir de meu','algo_seu'),('Próximo movimento','proximo_passo')]:linhas+=['','## '+title,d[key]]
+ for title,key in [('Aprovaçêo humana','aprovacao_humana'),('Primeira demonstraçêo','demonstracao'),('Rascunho de oferta','oferta'),('Fora do escopo','fora_do_escopo'),('O que quero construir de meu','algo_seu'),('Próximo movimento','proximo_passo')]:linhas+=['','## '+title,d[key]]
  return '\n'.join(linhas)+'\n'
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('json');p.add_argument('--saida');p.add_argument('--sobrescrever',action='store_true');a=p.parse_args()

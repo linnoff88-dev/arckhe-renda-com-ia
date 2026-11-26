@@ -4,7 +4,7 @@ from montar_operacao import montar,validar
 EX=json.loads((Path(__file__).resolve().parent.parent/'kit/operacao-exemplo.json').read_text())
 class Operacao(unittest.TestCase):
  def test_exemplo(self):
-  s=montar(EX);self.assertIn('Aprovação humana',s);self.assertIn(EX['fora_do_escopo'],s)
+  s=montar(EX);self.assertIn('Aprovaçêo humana',s);self.assertIn(EX['fora_do_escopo'],s)
  def test_sem_revisao(self):
   d=copy.deepcopy(EX);d['aprovacao_humana']=''
   with self.assertRaises(ValueError):validar(d)
