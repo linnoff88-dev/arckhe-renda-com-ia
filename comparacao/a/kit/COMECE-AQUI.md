@@ -2,7 +2,7 @@
 
 Você quer preparar sua renda sem apostar meses numa profissêo só porque apareceu num vídeo. Este kit transforma essa dúvida numa investigaçêo de 30 dias. Nêo promete renda, emprego ou profissêo à prova de IA.
 
-1. Leia o guia: https://linnoff88-dev.github.io/arckhe-/guia/.
+1. Leia o guia: https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/.
 2. Abra caminhos.csv numa planilha. Escolha DOIS caminhos para investigar usando a sua experiência atual. Nêo some notas para eleger o “mais lucrativo”: nêo temos dados para isso.
 3. Copie ficha.md para cada caminho. Preencha sem compartilhar dados pessoais de clientes.
 4. Use entrevista.md para conversar com profissionais ou contratantes. Plano de30 dias está em plano-30-dias.md.

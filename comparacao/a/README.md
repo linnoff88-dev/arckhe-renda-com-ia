@@ -2,10 +2,10 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Renda com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[![Renda com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/)
 
 
-🎬 [Vídeo em português.](https://linnoff88-dev.github.io/arckhe-/videos/)
+🎬 [Vídeo em português.](https://linnoff88-dev.github.io/arckhe-renda-com-ia/arckhe-/videos/)
 
 ## O que é
 
@@ -13,7 +13,7 @@ Você quer continuar útil no trabalho enquanto a inteligência artificial assum
 
 ## Guia de uso
 
-https://linnoff88-dev.github.io/arckhe-/guia/
+https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/
 
 ## Primeiro uso
 
