@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Renda com IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/es/)
+[![Renda com IA](https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/)](https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/es/)
 
 ## Qué es
 
@@ -12,7 +12,7 @@ Ya conoces problemas, clientes y decisiones que una herramienta por sí sola no 
 
 Tu experiencia puede orientar a un equipo de IA para organizar solicitudes, preparar borradores y acompañar una entrega. Tú diriges y revisas. El kit ayuda a pasar de esa visión a un mapa y una oferta; no instala ni ejecuta agentes.
 
-[Guía completa](https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/es/) · [Videos](https://linnoff88-dev.github.io/arckhe-renda-com-ia/arckhe-/videos/)
+[Guía completa](https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/es/) · [Videos](https://linnoff88-dev.github.io/arckhe-renda-com-ia/videos/)
 
 ## Empieza por tu visión
 
@@ -41,4 +41,4 @@ python3 scripts/testar.py
 
 El primer video se conserva: https://www.youtube.com/watch?v=aQoAdOuU_K4 . El segundo está en producción, con la visión de posibilidad y construcción. [Plan de comparación](comparacao/PLANO.md) y [guía A congelada](comparacao/a/guia/). Es una comparación editorial, con fechas y exposición diferentes.
 
-[Nuevo video: tu experiencia puede dirigir un equipo de IA](https://www.youtube.com/watch?v=zOCYbP3yoR8) · [Player](https://linnoff88-dev.github.io/arckhe-renda-com-ia/arckhe-/videos/possibilidades/)
+[Nuevo video: tu experiencia puede dirigir un equipo de IA](https://www.youtube.com/watch?v=zOCYbP3yoR8) · [Player](https://linnoff88-dev.github.io/arckhe-renda-com-ia/videos/possibilidades/)

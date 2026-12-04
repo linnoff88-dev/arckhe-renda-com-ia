@@ -5,7 +5,7 @@
 [![Renda com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-renda-com-ia/guia/)
 
 
-🎬 [Vídeo em português.](https://linnoff88-dev.github.io/arckhe-renda-com-ia/arckhe-/videos/)
+🎬 [Vídeo em português.](https://linnoff88-dev.github.io/arckhe-renda-com-ia/videos/)
 
 ## O que é
 
